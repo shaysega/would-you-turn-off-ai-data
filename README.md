@@ -32,9 +32,17 @@ votes.groupby("date")[["turn_it_off", "keep_it_on"]].sum().cumsum().plot()
 - **This is an open poll, not a scientific survey.** People choose to take part, so it shows what voters think, not what the world thinks.
 - **One vote per device is the aim, not a guarantee.** There is no login. Repeat votes and bots are blocked where we can, and some will get through.
 - **Where the link is shared matters.** A post in one community can move a country's numbers for a day.
-- **Small countries are grouped.** Until a country has 5 votes it is counted under `other`, so no single vote can be picked out.
+- **Small numbers are grouped.** A country with fewer than 5 votes on a day is counted under `other`, so no single vote can be picked out. If a whole day's `other` is still under 5, it is left out.
 - **There is nothing personal here.** No names, addresses, devices or chat messages.
 
 ## Use it
 
 Free to use, with credit to WouldYouTurnOffAI.com, under [CC BY 4.0](LICENSE). If you make something with it, open an issue and show us.
+
+## The site
+
+<img src="images/screenshot.png" alt="The ballot, the live count and the world chat" width="100%">
+
+<img src="images/phones.png" alt="The page on a phone, before and after voting" width="60%">
+
+<sub>These screenshots use sample numbers. The real count is at the top of this page and on [the site](https://wouldyouturnoffai.com).</sub>
