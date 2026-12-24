@@ -7,7 +7,12 @@ One question for the whole world. This is the open data behind **[WouldYouTurnOf
 ## Where it stands
 
 <!-- numbers -->
-Voting has just opened. The first numbers arrive after the first full day.
+**38 votes** through 2026-12-23. **84.2%** would turn it off, **15.8%** would keep it on.
+
+| Country | Turn it off | Keep it on | Votes |
+|---|--:|--:|--:|
+| 🇮🇱 Israel | 80.6% | 19.4% | 31 |
+| 🌍 Other countries | 100.0% | 0.0% | 7 |
 <!-- /numbers -->
 
 <img src="images/countries.svg" alt="Share of votes by country" width="100%">
