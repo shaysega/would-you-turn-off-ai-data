@@ -1,4 +1,6 @@
-<a href="https://wouldyouturnoffai.com"><img src="images/result.svg" alt="Would you turn off AI right now? Current result" width="100%"></a>
+<a href="https://wouldyouturnoffai.com"><img src="images/early-version.gif" alt="The ballot and the live count, with sample numbers" width="100%"></a>
+
+<sub>An early version, with sample numbers. The real count is below and on [the site](https://wouldyouturnoffai.com).</sub>
 
 **[WouldYouTurnOffAI.com](https://wouldyouturnoffai.com)** asks the whole world one question: would you turn off AI right now? This is its open data, updated every day.
 
@@ -15,6 +17,8 @@
 It opened on 23 December 2026.
 
 ## Where it stands
+
+<a href="https://wouldyouturnoffai.com"><img src="images/result.svg" alt="Would you turn off AI right now? Current result" width="100%"></a>
 
 <!-- numbers -->
 **38 votes** through 2026-12-23. **84.2%** would turn it off, **15.8%** would keep it on.
@@ -53,17 +57,3 @@ votes.groupby("date")[["turn_it_off", "keep_it_on"]].sum().cumsum().plot()
 ## Use it
 
 Free to use, with credit to WouldYouTurnOffAI.com, under [CC BY 4.0](LICENSE). If you make something with it, open an issue and show us.
-
-## The site
-
-<img src="images/screenshot.png" alt="The ballot, the live count and the world chat" width="100%">
-
-<img src="images/phones.png" alt="The page on a phone, before and after voting" width="60%">
-
-<sub>These screenshots use sample numbers. The real count is at the top of this page and on [the site](https://wouldyouturnoffai.com).</sub>
-
-### How it started
-
-An early version, back when it was called "Off or on". The numbers in it are samples, not real votes.
-
-<a href="images/early-version.mp4"><img src="images/early-version.gif" alt="A few seconds of the early version, with sample numbers moving" width="60%"></a>
