@@ -1,4 +1,4 @@
-<a href="https://wouldyouturnoffai.com"><img src="images/early-version.gif" alt="The ballot and the live count, with sample numbers" width="100%"></a>
+<a href="https://wouldyouturnoffai.com"><img src="images/early-version.gif" alt="The ballot and the live count, with sample numbers" width="520"></a>
 
 <sub>An early version, with sample numbers. The real count is below and on [the site](https://wouldyouturnoffai.com).</sub>
 
