@@ -1,8 +1,18 @@
 <a href="https://wouldyouturnoffai.com"><img src="images/result.svg" alt="Would you turn off AI right now? Current result" width="100%"></a>
 
-One question for the whole world. This is the open data behind **[WouldYouTurnOffAI.com](https://wouldyouturnoffai.com)**, updated every day.
+**[WouldYouTurnOffAI.com](https://wouldyouturnoffai.com)** asks the whole world one question: would you turn off AI right now? This is its open data, updated every day.
 
 **[Add your vote →](https://wouldyouturnoffai.com)**
+
+## What this is
+
+- **One question.** Yes, turn it off. No, keep it on.
+- **One vote each.** No sign-up and no name. You can't change your answer later.
+- **Live results.** Everyone sees the count move. After voting, you also see how each country voted.
+- **The reasons.** Voters can say why, from a list or in their own words, and talk in an anonymous world chat.
+- **Your own number.** Every voter gets one, like "voter no. 3 from Portugal".
+
+It opened on 23 December 2026.
 
 ## Where it stands
 
@@ -51,3 +61,9 @@ Free to use, with credit to WouldYouTurnOffAI.com, under [CC BY 4.0](LICENSE). I
 <img src="images/phones.png" alt="The page on a phone, before and after voting" width="60%">
 
 <sub>These screenshots use sample numbers. The real count is at the top of this page and on [the site](https://wouldyouturnoffai.com).</sub>
+
+### How it started
+
+An early version, back when it was called "Off or on". The numbers in it are samples, not real votes.
+
+<a href="images/early-version.mp4"><img src="images/early-version.gif" alt="A few seconds of the early version, with sample numbers moving" width="60%"></a>
