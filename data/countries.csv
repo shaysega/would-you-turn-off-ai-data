@@ -1,3 +1,18 @@
 country,name,turn_it_off,keep_it_on,total,percent_off
-IL,Israel,25,6,31,80.6
-other,Other countries,7,0,7,100.0
+US,United States,206,48,254,81.1
+IL,Israel,43,19,62,69.4
+GB,United Kingdom,49,9,58,84.5
+CA,Canada,41,2,43,95.3
+DE,Germany,21,4,25,84.0
+NL,Netherlands,14,4,18,77.8
+AU,Australia,13,3,16,81.2
+FR,France,10,0,10,100.0
+SE,Sweden,5,2,7,71.4
+NO,Norway,3,3,6,50.0
+AT,Austria,4,1,5,80.0
+ES,Spain,4,1,5,80.0
+GR,Greece,5,0,5,100.0
+IT,Italy,4,1,5,80.0
+RS,Serbia,4,1,5,80.0
+SG,Singapore,3,2,5,60.0
+other,Other countries,51,18,69,73.9

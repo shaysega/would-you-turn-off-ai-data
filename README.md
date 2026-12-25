@@ -21,12 +21,27 @@ It opened on 23 December 2026.
 <a href="https://wouldyouturnoffai.com"><img src="images/result.svg" alt="Would you turn off AI right now? Current result" width="100%"></a>
 
 <!-- numbers -->
-**38 votes** through 2026-12-23. **84.2%** would turn it off, **15.8%** would keep it on.
+**598 votes** through 2026-12-24. **80.3%** would turn it off, **19.7%** would keep it on.
 
 | Country | Turn it off | Keep it on | Votes |
 |---|--:|--:|--:|
-| 🇮🇱 Israel | 80.6% | 19.4% | 31 |
-| 🌍 Other countries | 100.0% | 0.0% | 7 |
+| 🇺🇸 United States | 81.1% | 18.9% | 254 |
+| 🇮🇱 Israel | 69.4% | 30.6% | 62 |
+| 🇬🇧 United Kingdom | 84.5% | 15.5% | 58 |
+| 🇨🇦 Canada | 95.3% | 4.7% | 43 |
+| 🇩🇪 Germany | 84.0% | 16.0% | 25 |
+| 🇳🇱 Netherlands | 77.8% | 22.2% | 18 |
+| 🇦🇺 Australia | 81.2% | 18.8% | 16 |
+| 🇫🇷 France | 100.0% | 0.0% | 10 |
+| 🇸🇪 Sweden | 71.4% | 28.6% | 7 |
+| 🇳🇴 Norway | 50.0% | 50.0% | 6 |
+| 🇦🇹 Austria | 80.0% | 20.0% | 5 |
+| 🇪🇸 Spain | 80.0% | 20.0% | 5 |
+| 🇬🇷 Greece | 100.0% | 0.0% | 5 |
+| 🇮🇹 Italy | 80.0% | 20.0% | 5 |
+| 🇷🇸 Serbia | 80.0% | 20.0% | 5 |
+| 🇸🇬 Singapore | 60.0% | 40.0% | 5 |
+| 🌍 Other countries | 73.9% | 26.1% | 69 |
 <!-- /numbers -->
 
 <img src="images/countries.svg" alt="Share of votes by country" width="100%">
