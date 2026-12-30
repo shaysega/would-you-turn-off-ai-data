@@ -21,11 +21,11 @@ It opened on 23 December 2026.
 <a href="https://wouldyouturnoffai.com"><img src="images/result.svg" alt="Would you turn off AI right now? Current result" width="100%"></a>
 
 <!-- numbers -->
-**810 votes** through 2026-12-28. **80.4%** would turn it off, **19.6%** would keep it on.
+**825 votes** through 2026-12-29. **80.1%** would turn it off, **19.9%** would keep it on.
 
 | Country | Turn it off | Keep it on | Votes |
 |---|--:|--:|--:|
-| 🇺🇸 United States | 82.7% | 17.3% | 358 |
+| 🇺🇸 United States | 82.7% | 17.3% | 365 |
 | 🇮🇱 Israel | 66.2% | 33.8% | 68 |
 | 🇬🇧 United Kingdom | 85.1% | 14.9% | 67 |
 | 🇨🇦 Canada | 86.4% | 13.6% | 59 |
@@ -41,7 +41,7 @@ It opened on 23 December 2026.
 | 🇮🇹 Italy | 80.0% | 20.0% | 5 |
 | 🇷🇸 Serbia | 80.0% | 20.0% | 5 |
 | 🇸🇬 Singapore | 60.0% | 40.0% | 5 |
-| 🌍 Other countries | 76.7% | 23.3% | 146 |
+| 🌍 Other countries | 75.3% | 24.7% | 154 |
 <!-- /numbers -->
 
 <img src="images/countries.svg" alt="Share of votes by country" width="100%">
